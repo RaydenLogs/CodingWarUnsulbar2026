@@ -8,6 +8,8 @@ public class Soal1 {
 
         cara1(kantong, jefri, nichol);
         cara2(kantong);
+        //Cara 3 (penyederhanaan cara ke 2)
+        System.out.println("Hasil cara 3: "+((kantong[0]+kantong[1]+kantong[2]+kantong[3]) % 2 == 0 ? 0 : 1));
     }
 
     static void cara1(int arr[], int a, int b){
