@@ -22,10 +22,10 @@ public class Soal1 {
 
             if (jefri < nichol) {
                 jefri += dipilih;
-                System.out.println("jefri mendapat " + dipilih);
+                System.out.println("jefri mendapat " + dipilih + ", total : "+jefri);
             } else {
                 nichol += dipilih;
-                System.out.println("nichol mendapat " + dipilih);
+                System.out.println("nichol mendapat " + dipilih + ", total : "+nichol);
             }
 
             dipilih = 0;
